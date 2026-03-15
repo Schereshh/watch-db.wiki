@@ -21,3 +21,21 @@ WatchDB is a web application where users log and rate the movies they watch, man
 **Secondary audience:** Film enthusiasts who want detailed personal stats about their viewing habits
 
 # 2. User Personas
+
+**Persona 1: Casual Tracker - Sara**
+- watches 3-5 movies / month via streaming servies and ocasionally in theaters
+- often forgets what she's watched 
+- wants a simple logging platform 
+- would love to see what her friends rated highly so she can choose accordingly
+
+**Persona 2: Social Movie Fan - James**
+- watches 6-8 movies / month, discusses movies with friends and family
+- currently shares recommendations through social media platforms and group chats, but it often gets lost
+- wants a feed of what his circle is watching and their ratings
+- likes being the "movie person" in his friend group and wants a profile which communicates that
+
+**Persona 3: Film Enthusiast - Jake**
+- watches 10+ movies / month from different eras and genres, a real cinephile
+- wants detailed personal statistics - genres watched, average ratings, trending movies
+- like rating and ranking, but doesn't want to write full reviews
+- would share his profile publicly as a movie resume
