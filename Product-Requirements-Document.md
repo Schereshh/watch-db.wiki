@@ -203,10 +203,66 @@ Copy share link → Send to friend
 /login                  → Log in
 /sign-up                → Create account
 /search                 → Movie search with results
-/movies/:id             → Movie detail page
+/movie/:id              → Movie detail page
 /profile                → Current user's profile (watched + watchlist tabs)
-/user/:username        → Public profile (v1.1)
+/:username              → Public profile (v1.1)
 /feed                   → Activity feed from followed users (v1.1)
 /lists/:id              → Shared list view (v1.2)
 /profile/stats          → Personal statistics dashboard (v1.2)
 ```
+
+## 8. Non-Functional Requirements
+
+Requirement | Detail
+-- | --
+Performance | Page loads < 2s. Search results < 1s. Feed loads < 1.5s.
+Security | Passwords hashed (bcrypt/argon2). Sessions managed server-side. API keys never exposed to the client. All input sanitized. HTTPS only.
+Privacy | Users control profile visibility (public/private). Following requires no approval by default, but private profiles hide activity.
+Accessibility | WCAG 2.1 AA — semantic HTML, keyboard navigation, screen reader support, sufficient color contrast.
+Scalability | Support 10,000 users without architecture changes. Feed queries optimized for up to 500 follows per user.
+Browser Support | Latest 2 versions of Chrome, Firefox, Safari, Edge.
+Responsiveness | Fully usable on mobile, tablet, and desktop. Mobile-first design.
+
+## 9. Contraints & Dependencies
+
+### 9.1 Constraints
+
+- **TMDB API rate limits:** ~40 requests / second - debounced search is recommended, server-side caching (?) 
+- **Budget:** $0 target - free tiers only (Vercel, Supabase, TMDB API)
+- **Team:** Small team, 2-6 people
+- **Timeline:** MVP in 6-8 weeks, social features in weeks 9-12
+
+### 9.2 Dependencies
+
+Dependency | Risk | Mitigation
+-- | -- | --
+TMDB API | Downtime or terms change | Cache movie data locally, abstract behind service layer
+Auth provider (Supabase, etc.) | Free tier limits | Monitor usage, design for portability
+Hosting (Vercel, etc.) | Bandwidth limits on free tier | Optimize images (TMDB CDN), lazy loading
+
+### 9.3 Assumptions
+- users have a modern browser and stable internet
+- TMDB remains free and available for non-commercial use
+- email/password is sufficient for MVP (OAuth added later)
+- english-only for the foreseeable future
+
+## 10. Open Questions
+1. **Rating system:* 5 star or 10 point scale? _(Recommendation: 5 star is more simpler, less decision paralysis)_
+2. **Watch date:** Should users log when they watched a movie or just that they watched it? _(Recommendation: optional date field, not enforced, but it can be added)_
+3. **Re-watches:** Can a user log the same movie multiple times? _(Recommendation: yes, with separate dates)_
+
+## 11. Release Plan
+
+Phase | Scope | Timeline
+-- | -- | --
+Sprint 0 | Project setup, architecture, database schema, CI/CD, wireframes, backlog | Weeks 1–2
+MVP (v1.0) | Auth, search, movie details, watchlist, watched log, ratings, user profile | Weeks 3–8
+Social (v1.1) | Public profiles, follow system, activity feed, reactions | Weeks 9–12
+Depth (v1.2) | Comments, custom lists, stats dashboard, recommendations, OAuth | Weeks 13–16
+
+## 12. Appendix: TMDB Attribution
+TMDB requires attribution for use of their API. The app must display:
+
+> _"This product uses the TMDB API but is not endorsed or certified by TMDB."_
+
+Along with the TMDB logo, on every page that displays TMDB data.
