@@ -39,3 +39,12 @@ WatchDB is a web application where users log and rate the movies they watch, man
 - wants detailed personal statistics - genres watched, average ratings, trending movies
 - like rating and ranking, but doesn't want to write full reviews
 - would share his profile publicly as a movie resume
+
+# 3. Market comparision
+
+Product | Strengths | Weaknesses | Our Opportunity
+-- | -- | -- | --
+IMDb Watchlist | Huge database, established brand | Buried in a cluttered interface, no social features | Clean focused UX, social layer
+Trakt | Powerful tracking, good integrations | Primarily TV-focused, complex UI, steep learning curve | Movie-first, simple onboarding
+Streaming apps | Built into the viewing experience | Only show their own catalog, no cross-platform tracking | Platform independent, unified tracking
+
