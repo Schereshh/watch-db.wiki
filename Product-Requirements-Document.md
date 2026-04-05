@@ -150,7 +150,7 @@ These bring the social dimension that differentiates WatchDB.
 **OAuth Login**
 - sign in with Google or Facebook
 
-###5.4 Won't Have (Out of Scope)
+### 5.4 Won't Have (Out of Scope)
 
 - TV show or series tracking
 - full text reviews or long-form writing
