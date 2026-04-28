@@ -4,7 +4,7 @@
 
 **Date:** March 14, 2026
 
-**Version:** 1.0
+**Version:** 1.1
 
 ***
 
@@ -124,6 +124,9 @@ These bring the social dimension that differentiates WatchDB.
 - see reaction counts on activity items
 
 ### 5.3 Could Have (v1.2 - Depth & Engagement)
+
+**Multiple watches**
+- one movie can be watched multiple times
 
 **Comments**
 - comment on a friend's movie log
