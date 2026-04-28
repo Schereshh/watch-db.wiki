@@ -123,6 +123,10 @@ These bring the social dimension that differentiates WatchDB.
 - react to a friend's activity (like, or simple emoji reactions)
 - see reaction counts on activity items
 
+**Watch diary**
+- a movie timeline that shows what movies did you watch and when
+- only movies with a valid _watched at_ are displayed in the diary
+
 ### 5.3 Could Have (v1.2 - Depth & Engagement)
 
 **Multiple watches**
